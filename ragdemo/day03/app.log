@@ -1,0 +1,8 @@
+2026-06-16 17:41:05,524 - jnone - INFO -this is a info log ,程序运行正常)
+2026-06-16 17:41:05,524 - jnone - WARNING -this is a warning log ,可能有一些小问题)
+2026-06-16 17:41:05,524 - jnone - ERROR -this is a error log ,发生错误)
+2026-06-16 17:41:05,524 - jnone - CRITICAL -this is a critical log ,严重错误)
+2026-06-16 17:58:52,531 -INFO -this is a info log ,程序运行正常)
+2026-06-16 17:58:52,531 -WARNING -this is a warning log ,可能有一些小问题)
+2026-06-16 17:58:52,531 -ERROR -this is a error log ,发生错误)
+2026-06-16 17:58:52,531 -CRITICAL -this is a critical log ,严重错误)

@@ -1,0 +1,39 @@
+# ============================================================
+# LangChain 0.3.24 生态兼容版本 (已验证所有导入通过)
+# ============================================================
+
+# 核心
+langchain==0.3.24
+langchain-core==0.3.86
+langchain-protocol==0.0.16
+langchain-text-splitters==0.3.8
+langsmith==0.3.45
+
+# 社区集成
+langchain-community==0.3.22
+
+# 模型提供商
+langchain-openai==0.3.35
+langchain-ollama==0.2.3
+
+# 向量数据库
+langchain-milvus==0.1.8
+pymilvus==2.5.4
+
+# OpenAI SDK 与 Tokenizer
+openai==2.41.1
+tiktoken==0.13.0
+
+# 数据验证
+pydantic==2.11.3
+pydantic_core==2.33.1
+pydantic-settings==2.9.1
+
+# 阿里百炼 (DashScope / 通义千问)
+dashscope==1.25.21
+
+# 环境变量
+python-dotenv==1.0.1
+
+# Ollama 本地模型
+ollama==0.4.7
